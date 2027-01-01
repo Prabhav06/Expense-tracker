@@ -1,0 +1,51 @@
+body {
+  font: 16px system-ui;
+  background: #f2f6f5;
+  color: #122d2a;
+}
+main {
+  max-width: 900px;
+  margin: 5vh auto;
+  padding: 1rem;
+}
+form,
+section,
+header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+header,
+section {
+  justify-content: space-between;
+}
+article,
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+}
+input,
+button {
+  font: inherit;
+  border: 1px solid #bfd2ce;
+  border-radius: 8px;
+  padding: 10px;
+}
+button {
+  background: #126256;
+  color: white;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.45;
+}
+strong,
+[role="alert"] {
+  color: #af3320;
+}
+meter {
+  width: 40%;
+}
