@@ -1,30 +1,33 @@
 {
-  "name": "expense-tracker",
-  "version": "1.0.0",
-  "description": "A simple expense tracker web application",
-  "main": "app.js",
+  "name": "personal-finance",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
+    "build": "tsc --noEmit && vite build",
     "start": "node app.js",
-    "dev": "nodemon app.js"
+    "test": "jest --runInBand"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "mongoose": "^7.5.0",
-    "cors": "^2.8.5",
-    "dotenv": "^16.3.1"
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "redis": "^5.8.0"
   },
   "devDependencies": {
-    "nodemon": "^3.0.1"
-  },
-  "engines": {
-    "node": ">=14.0.0"
-  },
-  "keywords": [
-    "expense",
-    "tracker",
-    "mongodb",
-    "express"
-  ],
-  "author": "Your Name",
-  "license": "MIT"
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "jest": "^30.1.0",
+    "mongodb-memory-server-core": "^10.2.0",
+    "prettier": "^3.10.3",
+    "supertest": "^7.1.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.0"
+  }
 }

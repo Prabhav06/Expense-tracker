@@ -1,0 +1,17 @@
+services:
+  web:
+    build: .
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Provide a random JWT_SECRET}
+      MONGODB_URI: mongodb://mongo:27017/ledger
+      REDIS_URL: redis://redis:6379
+    depends_on: [mongo, redis]
+    restart: on-failure
+  mongo:
+    image: mongo:7
+    volumes: [ledger:/data/db]
+  redis:
+    image: redis:7-alpine
+volumes:
+  ledger:
